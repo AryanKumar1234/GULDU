@@ -117,4 +117,3 @@ jobs:
           files: |
             out/AVIRBHAV-Remote.apk
             out/AVIRBHAV-Stage.exe
-          \
